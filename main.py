@@ -1,2 +1,2 @@
-print('hello git')
+print('hello')
 print('working in branch')
